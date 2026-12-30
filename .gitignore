@@ -1,0 +1,7 @@
+target/
+package/
+dist-mpv/
+testdata/
+study.cany/
+*.zip
+*.7z
